@@ -64,3 +64,9 @@ ViewModel — exposes streams of data relevant to the View.
 The difference compared to MVP pattern is that, in MVVM, the ViewModel does not hold a reference to the View as it is with the Presenter. In MVVM, the ViewModel exposes a stream of events to which various Views can bind. On the other hand, in the MVP case, the Presenter directly tells the View what to display. Let’s take a look at the MVVM schema:
 ![MVVM](https://cdn-images-1.medium.com/max/2400/0*wgul-7f3_G5PcN8T.png)
 In MVVM the View has a reference to ViewModel. ViewModel has no information about the View. There is a many-to-one relationship between View and ViewModel.
+
+## Comparison of MVC vs MVP vs MVVM
+Here is a table which sums up all the patterns I talked about:
+![Comp](https://cdn-images-1.medium.com/max/2400/0*IOIlEBcHQcJrTUks.png)
+
+As you may have noticed, MVC is not so good compared to MVP and MVVM when building a modular and testable modern app. But each pattern has its own advantages and disadvantages. It is a good choice if it exactly fits your needs. I suggest that you investigate and learn more about all these patterns as it is worth it.
