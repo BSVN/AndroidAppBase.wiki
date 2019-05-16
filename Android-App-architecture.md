@@ -53,7 +53,7 @@ MVP schema shows that the View and the Presenter are closely related. They need 
 This pattern has one significant but controllable disadvantage. The Presenter tends to expand to a huge all-knowing class if you are not careful enough and don’t break your code according to single responsibility principle. However, generally speaking, the MVP pattern offers a very good separation of concerns. It could be your main choice for your project.
 
 ## The Model-View-ViewModel (MVVM) pattern
-MVVM pattern is the third iteration of the approach. It became the architecture pattern recommended by Android team with Android Architecture Components’ release. That’s why we will be focusing on learning this pattern most of all. Also I will be using it for “My Crypto Coins” app. As before, let’s take a look at its separate code layers:
+MVVM pattern is the third iteration of the approach. It became the architecture pattern recommended by Android team with Android Architecture Components’ release. As before, let’s take a look at its separate code layers:
 
 Model — abstracts the data source. The ViewModel works with the Model to get and save the data.
 
